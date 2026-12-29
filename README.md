@@ -35,8 +35,7 @@ Toda bancada de manutenção tem um. A dúvida é de qual computador.
 
 ## 🧰 Caixa de ferramentas
 
-<img src="assets/icons/Python-Dark.svg" width="38" alt="Python" title="Python">
-<img src="assets/icons/NodeJS-Dark.svg" width="38" alt="Node.js" title="Node.js">
+<img src="assets/icons/Python-Dark.svg" width="38" alt="Python" title="Python"> <img src="assets/icons/NodeJS-Dark.svg" width="38" alt="Node.js" title="Node.js">
 <img src="assets/icons/CS.svg" width="38" alt="C#" title="C#">
 <img src="assets/icons/DotNet.svg" width="38" alt=".NET" title=".NET">
 <img src="assets/icons/Java-Dark.svg" width="38" alt="Java" title="Java">
@@ -44,8 +43,7 @@ Toda bancada de manutenção tem um. A dúvida é de qual computador.
 <img src="assets/icons/CPP.svg" width="38" alt="C++" title="C++">
 <img src="assets/icons/Arduino.svg" width="38" alt="Arduino IDE" title="Arduino IDE">
 
-<img src="assets/icons/React-Dark.svg" width="38" alt="React" title="React">
-<img src="assets/icons/TypeScript.svg" width="38" alt="TypeScript" title="TypeScript">
+<img src="assets/icons/React-Dark.svg" width="38" alt="React" title="React"> <img src="assets/icons/TypeScript.svg" width="38" alt="TypeScript" title="TypeScript">
 <img src="assets/icons/JavaScript.svg" width="38" alt="JavaScript" title="JavaScript">
 <img src="assets/icons/MySQL-Dark.svg" width="38" alt="MySQL" title="MySQL">
 <img src="assets/icons/Prisma.svg" width="38" alt="Prisma" title="Prisma">
