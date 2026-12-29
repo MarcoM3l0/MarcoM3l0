@@ -1,70 +1,67 @@
-# Olá, eu sou o Marco Melo 👋
+![Bancada do Marco em pixel art, com servidores à esquerda, terminal no centro e uma placa com quatro botões à direita](assets/bancada.png)
 
-### Estudante de Ciência da Computação | Desenvolvedor Back-end
+# Opa, Marco aqui 👋
 
-Sou apaixonado por resolver problemas complexos através do código. Com formação técnica em **Manutenção e Suporte em Informática** e atualmente cursando **Ciência da Computação**, uno o conhecimento de infraestrutura com o desenvolvimento de software escalável. Meu foco principal é a construção de sistemas robustos utilizando o ecossistema **.NET** e **Java**.
+Comecei consertando computadores. Hoje sou **Analista de TI**, estudo **Ciência da Computação** e também escrevo o software que roda neles.
 
----
+Se uma tarefa se repete muito, já começo a pensar em como passar o trabalho para um script em Python.
 
-### 🛠️ Tecnologias e Ferramentas
+## O que tem na bancada?
 
-**Back-end & Databases**
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=flat-square&logo=.net&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+Pode mexer em tudo. Da esquerda pra direita, você encontra…
 
-**Tools & Infra**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Hardware](https://img.shields.io/badge/Hardware_Support-FFD700?style=flat-square&logo=fixit&logoColor=black)
+### 🗄️ Nos servidores · [MicroShop](https://github.com/MarcoM3l0/MicroShop)
 
----
+Quando uma loja vira vários serviços, quem conversa com quem? É o que estou explorando com microsserviços em C# e .NET.
 
-### 🚀 Projetos em Destaque
+### 🖥️ No monitor · [Controle de Gastos Residenciais](https://github.com/MarcoM3l0/Controle-de-gastos-residenciais)
 
-| Projeto | Descrição | Stack |
-| :--- | :--- | :--- |
-| **[MicroShop](https://github.com/MarcoM3l0/MicroShop)** | Arquitetura de microsserviços desenvolvida com .NET, focada em escalabilidade e boas práticas de desenvolvimento back-end. | .NET, C#, Entity Framework |
-| **[Controle de Gastos](https://github.com/MarcoM3l0/Controle-de-gastos-residenciais)** | Sistema prático para gestão financeira, aplicando conceitos de CRUD, persistência de dados e lógica de negócios. | .Net, C#, Entity Framework, Typescript, React |
-| **[Jogo Lumina](https://github.com/MarcoM3l0/jogo-lumina-sistemas-embarcados)** | Projeto que integra software e hardware, demonstrando minha base técnica em sistemas eletrônicos e lógica de baixo nível. Integração entre software e sistemas embarcados. | C++, Arduino IDE |
+Pra onde foi o dinheiro? A investigação começa no React, passa por uma API em ASP.NET Core e termina no MySQL.
 
----
+### 🔌 Na placa · [Jogo Lumina](https://github.com/MarcoM3l0/jogo-lumina-sistemas-embarcados)
 
-<!-- ### 📊 Atividade no GitHub
+Aqui o código em C++ sai da tela. E, se o jogo não responde, vale conferir os fios antes de abrir a Arduino IDE.
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MarcoM3l0&theme=react-dark&area=true&hide_border=true" />
-</p>
+**[Abrir a gaveta dos outros projetos →](https://github.com/MarcoM3l0?tab=repositories)**
 
---->
+<details>
+<summary>🔎 Espiar atrás da bancada</summary>
 
-### 🎓 Formação & Objetivos
+**Um parafuso sobrando.**
 
-* **Graduação:** Cursando Ciência da Computação.
-* **Técnico:** Formado em Manutenção e Suporte em Informática.
-* **Foco Atual:** Desenvolvimento Back-end (Java, C#) e Análise de Sistemas.
+Toda bancada de manutenção tem um. A dúvida é de qual computador.
 
----
+</details>
 
-### 📫 Vamos nos conectar?
+## 🧰 Caixa de ferramentas
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcom3l0/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marco_m3l0)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josemarcomelonascimento@gmail.com)
+<img src="assets/icons/Python-Dark.svg" width="38" alt="Python" title="Python">
+<img src="assets/icons/NodeJS-Dark.svg" width="38" alt="Node.js" title="Node.js">
+<img src="assets/icons/CS.svg" width="38" alt="C#" title="C#">
+<img src="assets/icons/DotNet.svg" width="38" alt=".NET" title=".NET">
+<img src="assets/icons/Java-Dark.svg" width="38" alt="Java" title="Java">
+<img src="assets/icons/Spring-Dark.svg" width="38" alt="Spring Boot" title="Spring Boot">
+<img src="assets/icons/CPP.svg" width="38" alt="C++" title="C++">
+<img src="assets/icons/Arduino.svg" width="38" alt="Arduino IDE" title="Arduino IDE">
 
----
+<img src="assets/icons/React-Dark.svg" width="38" alt="React" title="React">
+<img src="assets/icons/TypeScript.svg" width="38" alt="TypeScript" title="TypeScript">
+<img src="assets/icons/JavaScript.svg" width="38" alt="JavaScript" title="JavaScript">
+<img src="assets/icons/MySQL-Dark.svg" width="38" alt="MySQL" title="MySQL">
+<img src="assets/icons/Prisma.svg" width="38" alt="Prisma" title="Prisma">
+<img src="assets/icons/Git.svg" width="38" alt="Git" title="Git">
+<img src="assets/icons/Linux-Dark.svg" width="38" alt="Linux" title="Linux">
+<img src="assets/icons/Windows-Dark.svg" width="38" alt="Windows Server" title="Windows Server">
+
+## 💬 Vamos conversar?
+
+<a href="https://www.linkedin.com/in/marcom3l0/"><img src="assets/icons/LinkedIn.svg" width="42" alt="LinkedIn" title="LinkedIn"></a>
+<a href="mailto:josemarcomelonascimento@gmail.com"><img src="assets/icons/Gmail-Dark.svg" width="42" alt="E-mail" title="E-mail"></a>
 
 ---
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarcoM3l0/MarcoM3l0/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarcoM3l0/MarcoM3l0/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/MarcoM3l0/MarcoM3l0/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man percorrendo meu gráfico de contribuições no GitHub" src="https://raw.githubusercontent.com/MarcoM3l0/MarcoM3l0/output/pacman-contribution-graph.svg">
 </picture>
